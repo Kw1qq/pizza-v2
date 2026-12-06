@@ -2,6 +2,7 @@ import { createTheme } from '@mantine/core'
 
 import { components } from './components'
 import { palette } from './palette'
+import { variantColorResolver } from './variant-color-resolver'
 
 const fontFamily = '"Nunito Variable", system-ui, sans-serif'
 
@@ -10,6 +11,7 @@ export const theme = createTheme({
   components,
   defaultRadius: 'lg',
   focusRing: 'auto',
+  cursorType: 'pointer',
   fontFamily,
   headings: {
     fontWeight: '700',
@@ -20,7 +22,9 @@ export const theme = createTheme({
       h3: { fontSize: '1.25rem', lineHeight: '1.4' }
     }
   },
-  primaryColor: 'neutral',
-  primaryShade: { dark: 1, light: 9 },
-  radius: { lg: '24px', xl: '999px' }
+  autoContrast: true,
+  primaryColor: 'orange',
+  primaryShade: { dark: 9, light: 6 },
+  radius: { lg: '24px', xl: '999px' },
+  variantColorResolver
 })

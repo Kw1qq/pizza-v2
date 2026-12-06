@@ -9,8 +9,8 @@
 
 ## Mantine and PostCSS
 
-- Put primitive color scales in `src/app/theme/palette.ts`. Define semantic tokens and Mantine CSS variable overrides for both schemes in `src/app/theme/variables.css` using Mantine palette variables.
-- Keep Mantine component defaults in `components.ts`. Button styles live in `components/button.module.css` and Chip styles in `styles-components/chip.module.css`. Compose the theme in `theme.ts` and pass it to the root `MantineProvider`.
+- Put primitive color scales in `src/app/theme/palette.ts` and semantic color tokens for each scheme in `src/app/theme/variables.css`. Keep Mantine variant color overrides in `variant-color-resolver.ts`.
+- Keep Mantine component defaults in `components.ts` and component CSS overrides in `styles-components/*.module.css`. Compose the theme in `theme.ts` and pass it to the root `MantineProvider`.
 - For buttons, use the Mantine sizes `sm`, `md`, and `lg` for Small, Regular, and Large. The design variants Primary, Secondary, Outline, and Ghost map to `filled`, `default`, `outline`, and `subtle`.
 - `ActionIcon` uses the same sizes and variants. Its CSS lives in `src/app/theme/styles-components/action-icon.module.css`. Use the default `md` radius for rounded corners and `radius='xl'` for a circle.
 - In `src/routes/__root.tsx`, load Mantine's CSS before `variables.css` and use `ColorSchemeScript` for the initial color scheme. The footer provides light, dark, and system modes. The favicon uses `src/assets/brand.png`.

@@ -1,7 +1,7 @@
 import { ActionIcon, Button, Chip } from '@mantine/core'
 
-import buttonClasses from './components/button.module.css'
 import actionIconClasses from './styles-components/action-icon.module.css'
+import buttonClasses from './styles-components/button.module.css'
 import chipClasses from './styles-components/chip.module.css'
 
 export const components = {

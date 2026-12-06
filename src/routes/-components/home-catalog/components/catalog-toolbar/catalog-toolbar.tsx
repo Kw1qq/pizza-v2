@@ -59,7 +59,7 @@ export function CatalogToolbar({ cartCount, onOpenCart }: CatalogToolbarProps) {
         className={classes.cart}
         leftSection={<ShoppingBasket aria-hidden='true' size={16} />}
         size='lg'
-        variant='brand'
+        variant='filled'
         onClick={onOpenCart}
       >
         Корзина{cartCount > 0 && ` · ${cartCount}`}

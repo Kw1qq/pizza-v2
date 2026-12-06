@@ -1,9 +1,10 @@
 :root {
   --page-width: 1200px;
   --page-gutter: clamp(16px, 4vw, 40px);
+  --transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.3s;
 }
 
-:root[data-mantine-color-scheme] {
+/* :root[data-mantine-color-scheme] {
   --mantine-color-body: var(--color-background);
   --mantine-color-text: var(--color-foreground);
   --mantine-color-dimmed: var(--color-muted-foreground);
@@ -15,7 +16,7 @@
   --mantine-primary-color-contrast: var(--color-primary-foreground);
   --mantine-primary-color-filled: var(--color-primary);
   --mantine-primary-color-filled-hover: var(--color-primary-hover);
-}
+} */
 
 /* Mantine palette indices 0–9 represent the design shades 50–900. */
 :root[data-mantine-color-scheme='light'] {
