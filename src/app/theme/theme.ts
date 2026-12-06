@@ -14,48 +14,48 @@ export const theme = createTheme({
   cursorType: 'pointer',
   fontFamily,
   fontSizes: {
-    sm: 'var(--typography-caption-size)',
-    md: 'var(--typography-body-sm-size)',
-    lg: 'var(--typography-body-md-size)',
-    xl: 'var(--typography-body-lg-size)'
+    sm: 'var(--font-size-caption)',
+    md: 'var(--font-size-body-sm)',
+    lg: 'var(--font-size-body-md)',
+    xl: 'var(--font-size-body-lg)'
   },
   headings: {
     fontWeight: '700',
     fontFamily,
     sizes: {
       h1: {
-        fontSize: 'var(--typography-heading-2xl-size)',
+        fontSize: 'var(--font-size-heading-2xl)',
         fontWeight: '800',
-        lineHeight: 'var(--typography-heading-2xl-leading)'
+        lineHeight: 'var(--line-height-heading-2xl)'
       },
       h2: {
-        fontSize: 'var(--typography-heading-xl-size)',
+        fontSize: 'var(--font-size-heading-xl)',
         fontWeight: '800',
-        lineHeight: 'var(--typography-heading-xl-leading)'
+        lineHeight: 'var(--line-height-heading-xl)'
       },
       h3: {
-        fontSize: 'var(--typography-heading-lg-size)',
-        lineHeight: 'var(--typography-heading-lg-leading)'
+        fontSize: 'var(--font-size-heading-lg)',
+        lineHeight: 'var(--line-height-heading-lg)'
       },
       h4: {
-        fontSize: 'var(--typography-heading-md-size)',
-        lineHeight: 'var(--typography-heading-md-leading)'
+        fontSize: 'var(--font-size-heading-md)',
+        lineHeight: 'var(--line-height-heading-md)'
       },
       h5: {
-        fontSize: 'var(--typography-title-lg-size)',
-        lineHeight: 'var(--typography-title-lg-leading)'
+        fontSize: 'var(--font-size-title-lg)',
+        lineHeight: 'var(--line-height-title-lg)'
       },
       h6: {
-        fontSize: 'var(--typography-title-md-size)',
-        lineHeight: 'var(--typography-title-md-leading)'
+        fontSize: 'var(--font-size-title-md)',
+        lineHeight: 'var(--line-height-title-md)'
       }
     }
   },
   lineHeights: {
-    sm: 'var(--typography-caption-leading)',
-    md: 'var(--typography-body-sm-leading)',
-    lg: 'var(--typography-body-md-leading)',
-    xl: 'var(--typography-body-lg-leading)'
+    sm: 'var(--line-height-caption)',
+    md: 'var(--line-height-body-sm)',
+    lg: 'var(--line-height-body-md)',
+    xl: 'var(--line-height-body-lg)'
   },
   autoContrast: true,
   primaryColor: 'orange',

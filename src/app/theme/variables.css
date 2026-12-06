@@ -4,45 +4,37 @@
   --transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.3s;
 
   /* Interpolate desktop and mobile typography between 768px and 1440px. */
-  --typography-viewport-step: calc((100vw - rem(768px)) / 672);
-  --typography-display-size: clamp(
-    rem(56px),
-    calc(rem(56px) + 114 * var(--typography-viewport-step)),
-    rem(170px)
-  );
-  --typography-display-leading: var(--typography-display-size);
-  --typography-heading-2xl-size: clamp(
+  --font-size-step: calc((100vw - rem(768px)) / 672);
+  --font-size-display: clamp(rem(56px), calc(rem(56px) + 114 * var(--font-size-step)), rem(170px));
+  --line-height-display: var(--font-size-display);
+  --font-size-heading-2xl: clamp(
     rem(36px),
-    calc(rem(36px) + 60 * var(--typography-viewport-step)),
+    calc(rem(36px) + 60 * var(--font-size-step)),
     rem(96px)
   );
-  --typography-heading-2xl-leading: var(--typography-heading-2xl-size);
-  --typography-heading-xl-size: clamp(
+  --line-height-heading-2xl: var(--font-size-heading-2xl);
+  --font-size-heading-xl: clamp(rem(64px), calc(rem(64px) + 16 * var(--font-size-step)), rem(80px));
+  --line-height-heading-xl: clamp(
     rem(64px),
-    calc(rem(64px) + 16 * var(--typography-viewport-step)),
-    rem(80px)
-  );
-  --typography-heading-xl-leading: clamp(
-    rem(64px),
-    calc(rem(64px) + 18 * var(--typography-viewport-step)),
+    calc(rem(64px) + 18 * var(--font-size-step)),
     rem(82px)
   );
-  --typography-heading-lg-size: 60px;
-  --typography-heading-lg-leading: 68px;
-  --typography-heading-md-size: 48px;
-  --typography-heading-md-leading: var(--typography-heading-md-size);
-  --typography-title-lg-size: 32px;
-  --typography-title-lg-leading: 40px;
-  --typography-title-md-size: 24px;
-  --typography-title-md-leading: 32px;
-  --typography-body-lg-size: 24px;
-  --typography-body-lg-leading: 32px;
-  --typography-body-md-size: 18px;
-  --typography-body-md-leading: 26px;
-  --typography-body-sm-size: 16px;
-  --typography-body-sm-leading: 1.5;
-  --typography-caption-size: 14px;
-  --typography-caption-leading: 22px;
+  --font-size-heading-lg: 60px;
+  --line-height-heading-lg: 68px;
+  --font-size-heading-md: 48px;
+  --line-height-heading-md: var(--font-size-heading-md);
+  --font-size-title-lg: 32px;
+  --line-height-title-lg: 40px;
+  --font-size-title-md: 24px;
+  --line-height-title-md: 32px;
+  --font-size-body-lg: 24px;
+  --line-height-body-lg: 32px;
+  --font-size-body-md: 18px;
+  --line-height-body-md: 26px;
+  --font-size-body-sm: 16px;
+  --line-height-body-sm: 1.5;
+  --font-size-caption: 14px;
+  --line-height-caption: 22px;
 }
 
 body {
