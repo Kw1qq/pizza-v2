@@ -42,12 +42,10 @@ export function CatalogToolbar({ cartCount, onOpenCart }: CatalogToolbarProps) {
           {categoryIds.map((id) => (
             <Chip
               key={id}
-              classNames={{ label: classes.category }}
               icon={false}
               name='catalog-category'
-              radius='xl'
               value={id}
-              variant='filled'
+              variant='catalog-category'
               onClick={() => {
                 if (id === active) navigateToCategory(id)
               }}
