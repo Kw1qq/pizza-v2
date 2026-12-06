@@ -7,7 +7,7 @@
     "node": "^22.22.2 || >=24.15.0"
   },
   "scripts": {
-    "dev": "vite dev --host",
+    "dev": "vite dev --host --port 3003",
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
