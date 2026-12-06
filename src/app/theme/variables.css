@@ -2,6 +2,47 @@
   --page-width: 1200px;
   --page-gutter: clamp(16px, 4vw, 40px);
   --transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.3s;
+
+  /* Interpolate desktop and mobile typography between 768px and 1440px. */
+  --typography-viewport-step: calc((100vw - rem(768px)) / 672);
+  --typography-display-size: clamp(
+    rem(56px),
+    calc(rem(56px) + 114 * var(--typography-viewport-step)),
+    rem(170px)
+  );
+  --typography-display-leading: var(--typography-display-size);
+  --typography-heading-2xl-size: clamp(
+    rem(36px),
+    calc(rem(36px) + 60 * var(--typography-viewport-step)),
+    rem(96px)
+  );
+  --typography-heading-2xl-leading: var(--typography-heading-2xl-size);
+  --typography-heading-xl-size: clamp(
+    rem(64px),
+    calc(rem(64px) + 16 * var(--typography-viewport-step)),
+    rem(80px)
+  );
+  --typography-heading-xl-leading: clamp(
+    rem(64px),
+    calc(rem(64px) + 18 * var(--typography-viewport-step)),
+    rem(82px)
+  );
+  --typography-heading-lg-size: 60px;
+  --typography-heading-lg-leading: 68px;
+  --typography-heading-md-size: 48px;
+  --typography-heading-md-leading: var(--typography-heading-md-size);
+  --typography-title-lg-size: 32px;
+  --typography-title-lg-leading: 40px;
+  --typography-title-md-size: 24px;
+  --typography-title-md-leading: 32px;
+  --typography-body-lg-size: 24px;
+  --typography-body-lg-leading: 32px;
+  --typography-body-md-size: 18px;
+  --typography-body-md-leading: 26px;
+  --typography-body-sm-size: 16px;
+  --typography-body-sm-leading: 1.5;
+  --typography-caption-size: 14px;
+  --typography-caption-leading: 22px;
 }
 
 /* :root[data-mantine-color-scheme] {

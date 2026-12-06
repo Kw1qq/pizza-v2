@@ -13,6 +13,7 @@ export const theme = createTheme({
   focusRing: 'auto',
   cursorType: 'pointer',
   fontFamily,
+  fontSizes: { md: 'var(--typography-body-sm-size)' },
   headings: {
     fontWeight: '700',
     fontFamily,
@@ -45,7 +46,7 @@ export const theme = createTheme({
       }
     }
   },
-  lineHeights: { md: '1.5' },
+  lineHeights: { md: 'var(--typography-body-sm-leading)' },
   autoContrast: true,
   primaryColor: 'orange',
   primaryShade: { dark: 9, light: 6 },

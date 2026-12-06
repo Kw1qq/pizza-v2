@@ -1,28 +1,3 @@
-:root {
-  --typography-display-size: 170px;
-  --typography-display-leading: 170px;
-  --typography-heading-2xl-size: 96px;
-  --typography-heading-2xl-leading: 96px;
-  --typography-heading-xl-size: 80px;
-  --typography-heading-xl-leading: 82px;
-  --typography-heading-lg-size: 60px;
-  --typography-heading-lg-leading: 68px;
-  --typography-heading-md-size: 48px;
-  --typography-heading-md-leading: 48px;
-  --typography-title-lg-size: 32px;
-  --typography-title-lg-leading: 40px;
-  --typography-title-md-size: 24px;
-  --typography-title-md-leading: 32px;
-  --typography-body-lg-size: 24px;
-  --typography-body-lg-leading: 32px;
-  --typography-body-md-size: 18px;
-  --typography-body-md-leading: 26px;
-  --typography-body-sm-size: 16px;
-  --typography-body-sm-leading: 24px;
-  --typography-caption-size: 14px;
-  --typography-caption-leading: 22px;
-}
-
 body {
   font-weight: 500;
   letter-spacing: 0.005em;
@@ -120,15 +95,4 @@ body {
 
 .root[data-variant='link'] {
   text-decoration: underline;
-}
-
-@media (width < $mantine-breakpoint-sm) {
-  :root {
-    --typography-display-size: 56px;
-    --typography-display-leading: 56px;
-    --typography-heading-2xl-size: 36px;
-    --typography-heading-2xl-leading: 36px;
-    --typography-heading-xl-size: 64px;
-    --typography-heading-xl-leading: 64px;
-  }
 }
