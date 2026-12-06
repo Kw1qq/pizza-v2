@@ -13,7 +13,12 @@ export const theme = createTheme({
   focusRing: 'auto',
   cursorType: 'pointer',
   fontFamily,
-  fontSizes: { md: 'var(--typography-body-sm-size)' },
+  fontSizes: {
+    sm: 'var(--typography-caption-size)',
+    md: 'var(--typography-body-sm-size)',
+    lg: 'var(--typography-body-md-size)',
+    xl: 'var(--typography-body-lg-size)'
+  },
   headings: {
     fontWeight: '700',
     fontFamily,
@@ -46,7 +51,12 @@ export const theme = createTheme({
       }
     }
   },
-  lineHeights: { md: 'var(--typography-body-sm-leading)' },
+  lineHeights: {
+    sm: 'var(--typography-caption-leading)',
+    md: 'var(--typography-body-sm-leading)',
+    lg: 'var(--typography-body-md-leading)',
+    xl: 'var(--typography-body-lg-leading)'
+  },
   autoContrast: true,
   primaryColor: 'orange',
   primaryShade: { dark: 9, light: 6 },

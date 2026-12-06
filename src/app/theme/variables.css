@@ -50,6 +50,18 @@ body {
   letter-spacing: 0.005em;
 }
 
+.mantine-Title-root {
+  letter-spacing: 0;
+}
+
+.mantine-Title-root:where([data-size='h4'], h4:not([data-size])) {
+  letter-spacing: -0.03em;
+}
+
+.mantine-Title-root:where([data-size='h6'], h6:not([data-size])) {
+  letter-spacing: 0.005em;
+}
+
 /* :root[data-mantine-color-scheme] {
   --mantine-color-body: var(--color-background);
   --mantine-color-text: var(--color-foreground);

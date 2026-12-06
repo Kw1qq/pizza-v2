@@ -22,7 +22,7 @@ export function CatalogSection({ category, items, onAdd }: CatalogSectionProps) 
 
   return (
     <section aria-labelledby={headingId} className={classes.section} id={category}>
-      <Title className={classes.heading} id={headingId} order={2} variant='title-lg'>
+      <Title className={classes.heading} id={headingId} order={2} size='h5'>
         {categories[category]}
       </Title>
       <div className={classes.content} data-promotion={hasPromotion || undefined}>

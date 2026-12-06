@@ -13,6 +13,6 @@
 - Keep Mantine component defaults in `components.ts` and component CSS overrides in `styles-components/*.module.css`. Compose the theme in `theme.ts` and pass it to the root `MantineProvider`.
 - For buttons, use the Mantine sizes `sm`, `md`, and `lg` for Small, Regular, and Large. The design variants Primary, Secondary, Outline, and Ghost map to `filled`, `default`, `outline`, and `subtle`.
 - `ActionIcon` uses the same sizes and variants. Its CSS lives in `src/app/theme/styles-components/action-icon.module.css`. Use the default `md` radius for rounded corners and `radius='xl'` for a circle.
-- Keep font sizes and line heights in `src/app/theme/variables.css`. The display, heading-2xl, and heading-xl sizes scale between 768 and 1440 px. Use these variables for default typography in `theme.ts` and named `Title` and `Text` variants in `components.ts`.
+- Keep font sizes and line heights in `src/app/theme/variables.css` and reference them in `theme.ts`. Use Mantine's `order` for the heading hierarchy and `size` to select its visual scale. Use `Text size='sm'` for captions.
 - In `src/routes/__root.tsx`, load Mantine's CSS before `variables.css` and use `ColorSchemeScript` for the initial color scheme. The footer provides light, dark, and system modes. The favicon uses `src/assets/brand.png`.
 - `postcss.config.mjs` enables Mantine's `autoRem` for pixel values in CSS declarations. Use `em()` or the `$mantine-breakpoint-*` variables for media queries. Use `rem()` explicitly for values inside expressions such as `calc()` and `clamp()` when they should scale.
