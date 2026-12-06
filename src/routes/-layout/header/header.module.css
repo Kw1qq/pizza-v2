@@ -1,4 +1,4 @@
-.root {
+.header {
   display: flex;
   width: min(var(--page-width), calc(100% - 2 * var(--page-gutter)));
   min-height: 40px;
@@ -15,46 +15,20 @@
   gap: 16px;
 }
 
-.actions button[aria-disabled='true'] {
-  opacity: 1;
-}
-
-.actions :global(.mantine-ActionIcon-root) {
-  border: 0;
-  background: var(--color-secondary);
-  color: var(--color-secondary-foreground);
-}
-
 .address {
-  max-width: min(45vw, 240px);
-  padding-inline: 0;
-  color: var(--color-foreground);
-  font-weight: 400;
+  color: var(--mantine-color-text);
 }
 
-.address svg {
+.addressIcon {
   color: var(--color-accent-quaternary);
-}
-
-.address span {
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .addressDropdown {
   width: min(300px, calc(100vw - 32px));
 }
 
-.actions .login {
-  height: 40px;
-  padding-inline: 24px;
-  background: var(--color-footer);
-  color: var(--color-footer-foreground);
-  font-weight: 400;
-}
-
 @media (max-width: 700px) {
-  .root {
+  .header {
     margin-block: 24px 32px;
     padding-inline: 0;
   }
@@ -64,15 +38,10 @@
     min-width: 0;
   }
 
-  .actions > :global(.mantine-Button-root):not(.login) {
+  .actions > :global(.mantine-Button-root) {
     --button-padding-x-md: var(--button-padding-x-sm);
 
     min-width: 0;
-  }
-
-  .actions .login {
-    flex-shrink: 0;
-    padding-inline: 14px;
   }
 
   .actions :global(.mantine-ActionIcon-root) {

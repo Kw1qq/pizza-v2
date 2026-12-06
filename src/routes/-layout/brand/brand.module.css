@@ -1,7 +1,7 @@
 .root {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 4px;
   color: var(--color-foreground);
   font-size: 16px;
   font-weight: 800;

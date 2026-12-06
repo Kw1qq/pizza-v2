@@ -12,7 +12,7 @@ export function Header() {
   const [addressOpened, setAddressOpened] = useState(false)
 
   return (
-    <header className={classes.root}>
+    <header className={classes.header}>
       <Brand />
       <div className={classes.actions}>
         <Popover
@@ -23,8 +23,10 @@ export function Header() {
         >
           <Popover.Target>
             <Button
+              rightSection={
+                <ChevronDown aria-hidden='true' className={classes.addressIcon} size={14} />
+              }
               className={classes.address}
-              rightSection={<ChevronDown aria-hidden='true' size={14} />}
               variant='subtle'
               onClick={() => setAddressOpened((opened) => !opened)}
             >
@@ -50,29 +52,26 @@ export function Header() {
           </Popover.Dropdown>
         </Popover>
         <ActionIcon
-          disabled
           aria-label='История заказов'
+          color='neutral.1'
           radius='xl'
           size='sm'
           title='История заказов пока недоступна'
+          variant='filled'
         >
           <History aria-hidden='true' />
         </ActionIcon>
         <ActionIcon
-          disabled
           aria-label='Профиль'
+          color='neutral.1'
           radius='xl'
           size='sm'
           title='Профиль пока недоступен'
+          variant='filled'
         >
           <UserRound aria-hidden='true' />
         </ActionIcon>
-        <Button
-          disabled
-          className={classes.login}
-          title='Вход пока недоступен'
-          variant='brand-light'
-        >
+        <Button size='md' title='Вход пока недоступен' variant='light'>
           Войти
         </Button>
       </div>
