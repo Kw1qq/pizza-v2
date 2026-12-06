@@ -61,9 +61,17 @@
 
   .actions {
     gap: 8px;
+    min-width: 0;
+  }
+
+  .actions > :global(.mantine-Button-root):not(.login) {
+    --button-padding-x-md: var(--button-padding-x-sm);
+
+    min-width: 0;
   }
 
   .actions .login {
+    flex-shrink: 0;
     padding-inline: 14px;
   }
 

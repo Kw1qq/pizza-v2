@@ -50,17 +50,10 @@
 }
 
 .add {
-  height: 40px;
-  margin-top: auto;
-  padding-inline: clamp(12px, 1.7vw, 24px);
-  border: 0;
-  font-size: 14px;
-  font-weight: 400;
-  font-variant-numeric: tabular-nums;
-}
+  --button-padding-x-md: clamp(rem(12px), 1.7vw, rem(24px));
 
-.add :global(.mantine-Button-inner) {
-  justify-content: space-between;
+  margin-top: auto;
+  font-variant-numeric: tabular-nums;
 }
 
 .root[data-featured] {

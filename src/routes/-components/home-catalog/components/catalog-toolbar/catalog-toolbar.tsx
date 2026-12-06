@@ -58,6 +58,7 @@ export function CatalogToolbar({ cartCount, onOpenCart }: CatalogToolbarProps) {
       <Button
         className={classes.cart}
         leftSection={<ShoppingBasket aria-hidden='true' size={16} />}
+        size='lg'
         variant='brand'
         onClick={onOpenCart}
       >

@@ -17,9 +17,6 @@
 
 .cart {
   flex: none;
-  height: 52px;
-  padding-inline: 24px;
-  font-weight: 400;
 }
 
 @media (max-width: em(760px)) {
@@ -34,8 +31,8 @@
   }
 
   .cart {
+    --button-height-lg: var(--button-height-md);
+
     align-self: flex-end;
-    height: 44px;
-    font-size: 14px;
   }
 }

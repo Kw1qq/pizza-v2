@@ -10,6 +10,7 @@
 ## Mantine and PostCSS
 
 - Put primitive color scales in `src/app/theme/palette.ts`. Define semantic tokens and Mantine CSS variable overrides for both schemes in `src/app/theme/variables.css` using Mantine palette variables.
-- Keep Mantine component defaults in `components.ts` and component CSS overrides in `styles-components/*.module.css`. Compose the theme in `theme.ts` and pass it to the root `MantineProvider`.
+- Keep Mantine component defaults in `components.ts`. Button styles live in `components/button.module.css` and Chip styles in `styles-components/chip.module.css`. Compose the theme in `theme.ts` and pass it to the root `MantineProvider`.
+- For buttons, use the Mantine sizes `sm`, `md`, and `lg` for Small, Regular, and Large. The design variants Primary, Secondary, Outline, and Ghost map to `filled`, `default`, `outline`, and `subtle`.
 - In `src/routes/__root.tsx`, load Mantine's CSS before `variables.css` and use `ColorSchemeScript` for the initial color scheme. The footer provides light, dark, and system modes. The favicon uses `src/assets/brand.png`.
 - `postcss.config.mjs` enables Mantine's `autoRem` for pixel values in CSS declarations. Use `em()` or the `$mantine-breakpoint-*` variables for media queries. Use `rem()` explicitly for values inside expressions such as `calc()` and `clamp()` when they should scale.

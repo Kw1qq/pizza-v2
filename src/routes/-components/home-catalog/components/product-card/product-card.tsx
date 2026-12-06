@@ -38,6 +38,7 @@ export function ProductCard({ item, onAdd }: ProductCardProps) {
         fullWidth
         aria-label={`Добавить «${item.name}» за ${formatPrice(item.price)}`}
         className={classes.add}
+        justify='space-between'
         rightSection={<Plus aria-hidden='true' size={16} />}
         variant='default'
         onClick={() => onAdd(item)}
