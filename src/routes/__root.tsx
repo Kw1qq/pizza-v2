@@ -11,6 +11,7 @@ import { Footer } from './-layout/footer'
 import { Header } from './-layout/header'
 
 import themeVariables from '@/app/theme/variables.css?url'
+import nunitoStyles from '@fontsource-variable/nunito/index.css?url'
 import mantineStyles from '@mantine/core/styles.css?url'
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
@@ -18,6 +19,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { href: brandImage, rel: 'icon', type: 'image/png' },
       { href: mantineStyles, rel: 'stylesheet' },
+      { href: nunitoStyles, rel: 'stylesheet' },
       { href: themeVariables, rel: 'stylesheet' }
     ],
     meta: [
