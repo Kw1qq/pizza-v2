@@ -45,6 +45,11 @@
   --typography-caption-leading: 22px;
 }
 
+body {
+  font-weight: 500;
+  letter-spacing: 0.005em;
+}
+
 /* :root[data-mantine-color-scheme] {
   --mantine-color-body: var(--color-background);
   --mantine-color-text: var(--color-foreground);
