@@ -1,33 +1,29 @@
 # Repository Guidelines
 
-## Project Structure & Module Organization
+## Stack & Application Setup
 
-- `src/app` holds the TanStack router, the per-router QueryClient factory, and the Mantine theme. Make route changes in `src/routes` and let TanStack regenerate `src/app/routeTree.gen.ts`.
-- `src/routes/index.tsx` is the home page. Give each new route its own directory with `index.tsx`, an optional `route.tsx` for a layout, and `-components` for page-local components. Put site-wide layout components in `src/routes/-layout` and reusable UI in `src/shared`.
-- Put reusable functions in `src/utils`, Zustand stores in `src/store`, and static assets in `src/assets`.
-- Group API operations by entity and operation in `src/api`, for example `pizzas/get-pizza-catalog`. Pair each TanStack Start server function with its query or mutation options. Use the entity's query-key factory and keep Axios access in `src/api/client.server.ts`.
+Use React, strict TypeScript, TanStack Start and Query, Mantine, Lucide, React Hook Form, Zod, Axios, and Zustand.
 
-## Build, Test & Development Commands
+- `src/app/router.ts` creates the router and calls `src/app/query-client.ts` for an isolated QueryClient. TanStack generates `src/app/routeTree.gen.ts`.
+- In `src/app/theme`, put Mantine colors in `palette.ts`, component defaults in `components.ts`, and component CSS overrides in `styles-components/*.module.css`. Compose the theme in `theme.ts` and pass it to the root `MantineProvider`.
+- Put utility functions in `src/utils`, Zustand stores in `src/store`, and static assets in `src/assets`.
 
-Use Node.js 22.22.2 or newer in the 22 series, or Node.js 24.15 or newer.
+## Routes & Components
 
-- `npm ci` installs dependencies from `package-lock.json`.
-- `npm run dev` starts the Vite development server on port 3000.
-- `npm run build` builds the client and SSR bundles. `npm run preview` serves the build locally.
-- `npm run typecheck`, `npm run lint`, and `npm run format:check` check TypeScript, ESLint, and Prettier. Use `npm run format` to apply formatting.
+The home page is `src/routes/index.tsx`. Give other routes their own directory with `index.tsx`, an optional `route.tsx` for a layout, and `-components` for page-local UI. Put site-wide layout in `src/routes/-layout` and UI reused across pages in `src/shared`. Directories prefixed with `-` are skipped by the route generator.
 
-## Coding Style & Naming
+Use named function declarations, PascalCase component names, and kebab-case filenames. Give each component its own folder, such as `header/` with `header.tsx`, `header.module.css`, and an `index.ts` re-export.
 
-Use strict TypeScript and named function declarations for React components. Prettier uses two spaces, single quotes in TypeScript and JSX, and omits semicolons. Use kebab-case filenames and PascalCase component names. Give UI components a directory with `component.tsx`, `component.module.css`, and an `index.ts` re-export. Keep Mantine overrides in `src/app/theme/styles-components`.
+## API Conventions
 
-## Testing Guidelines
+Group requests in `src/api/<entity>/<operation>/`. Pair `<operation>.ts`, a TanStack Start server function, with `<operation>-query-options.ts` or `<operation>-mutation-options.ts`. Keep types near the operation, at the entity level when shared, or in `src/api/types` for cross-entity types. Centralize query keys in an entity-level factory for lookups and invalidation. Use `src/api/client.server.ts` for Axios and the `.server.ts` suffix for server-only modules. Validate inputs with Zod.
 
-The repository currently has no automated test runner or coverage threshold. Run the checks and build before opening a PR. Smoke-test affected routes in the browser or through SSR. Use a mock backend for payment and cancellation checks.
+## Development & Verification
 
-## Local API Configuration
-
-Copy `.env.example` to `.env.local` to override `VITE_API_BASE_URL`. Keep credentials out of `VITE_*` variables and checked-in files.
+- Use Node.js 22.22.2+ in the 22 series or 24.15+. Run `npm ci`, then `npm run dev` for Vite on port 3000.
+- Run `npm run typecheck`, `npm run lint`, `npm run format:check`, and `npm run build`. Use `npm run format` to format and `npm run preview` to serve the build. Prettier uses two spaces, single quotes, and no semicolons.
+- There is no automated test runner or coverage threshold. Smoke-test affected routes and mock payment or cancellation calls. Override `VITE_API_BASE_URL` in `.env.local` using `.env.example`. Treat `VITE_*` values as public.
 
 ## Commits & Pull Requests
 
-Keep commits focused and follow existing prefixes such as `feat(api):`, `refactor(app):`, and `chore:`. For PRs, summarize the change and verification, link the issue when available, and include screenshots for visible UI changes.
+Ask for clarification when scope or behavior is unclear. Make focused commits using prefixes such as `feat(api):` and `refactor(app):`. When asked to push, use the confirmed branch and repository. In PRs, summarize the change and checks, link relevant issues, and include screenshots for visible UI changes.
