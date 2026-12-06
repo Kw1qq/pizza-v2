@@ -1,14 +1,10 @@
 :root {
   --typography-display-size: 170px;
   --typography-display-leading: 170px;
-  --typography-display-pixel-size: 194px;
-  --typography-display-pixel-leading: 172px;
   --typography-heading-2xl-size: 96px;
   --typography-heading-2xl-leading: 96px;
   --typography-heading-xl-size: 80px;
   --typography-heading-xl-leading: 82px;
-  --typography-heading-xl-pixel-size: 82px;
-  --typography-heading-xl-pixel-leading: 82px;
   --typography-heading-lg-size: 60px;
   --typography-heading-lg-leading: 68px;
   --typography-heading-md-size: 48px;
@@ -51,14 +47,6 @@ body {
   letter-spacing: 0;
 }
 
-.root[data-variant='display-pixel'] {
-  font-family: 'Pixelify Sans Variable', var(--mantine-font-family);
-  font-size: var(--typography-display-pixel-size);
-  font-weight: 500;
-  line-height: var(--typography-display-pixel-leading);
-  letter-spacing: 0;
-}
-
 .root[data-variant='heading-2xl'] {
   font-size: var(--typography-heading-2xl-size);
   font-weight: 800;
@@ -70,14 +58,6 @@ body {
   font-size: var(--typography-heading-xl-size);
   font-weight: 800;
   line-height: var(--typography-heading-xl-leading);
-  letter-spacing: 0;
-}
-
-.root[data-variant='heading-xl-pixel'] {
-  font-family: 'Pixelify Sans Variable', var(--mantine-font-family);
-  font-size: var(--typography-heading-xl-pixel-size);
-  font-weight: 700;
-  line-height: var(--typography-heading-xl-pixel-leading);
   letter-spacing: 0;
 }
 
@@ -146,13 +126,9 @@ body {
   :root {
     --typography-display-size: 56px;
     --typography-display-leading: 56px;
-    --typography-display-pixel-size: 64px;
-    --typography-display-pixel-leading: 56px;
     --typography-heading-2xl-size: 36px;
     --typography-heading-2xl-leading: 36px;
     --typography-heading-xl-size: 64px;
     --typography-heading-xl-leading: 64px;
-    --typography-heading-xl-pixel-size: 68px;
-    --typography-heading-xl-pixel-leading: 64px;
   }
 }
