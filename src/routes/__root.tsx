@@ -6,6 +6,8 @@ import { createRootRouteWithContext, HeadContent, Scripts } from '@tanstack/reac
 
 import { theme } from '@/app/theme/theme'
 
+import { Header } from './-layout/header'
+
 import mantineStyles from '@mantine/core/styles.css?url'
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
@@ -28,7 +30,10 @@ function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
         <HeadContent />
       </head>
       <body>
-        <MantineProvider theme={theme}>{children}</MantineProvider>
+        <MantineProvider theme={theme}>
+          <Header />
+          {children}
+        </MantineProvider>
         <Scripts />
       </body>
     </html>
