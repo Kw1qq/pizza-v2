@@ -5,14 +5,21 @@ import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/c
 import { createRootRouteWithContext, HeadContent, Scripts } from '@tanstack/react-router'
 
 import { theme } from '@/app/theme/theme'
+import brandImage from '@/assets/brand.png?no-inline'
 
+import { Footer } from './-layout/footer'
 import { Header } from './-layout/header'
 
+import themeVariables from '@/app/theme/variables.css?url'
 import mantineStyles from '@mantine/core/styles.css?url'
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    links: [{ href: mantineStyles, rel: 'stylesheet' }],
+    links: [
+      { href: brandImage, rel: 'icon', type: 'image/png' },
+      { href: mantineStyles, rel: 'stylesheet' },
+      { href: themeVariables, rel: 'stylesheet' }
+    ],
     meta: [
       { charSet: 'utf-8' },
       { content: 'width=device-width, initial-scale=1', name: 'viewport' },
@@ -33,6 +40,7 @@ function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
         <MantineProvider theme={theme}>
           <Header />
           {children}
+          <Footer />
         </MantineProvider>
         <Scripts />
       </body>

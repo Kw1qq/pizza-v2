@@ -29,7 +29,6 @@ export default eslint({
   .append(prettierRecommended)
   .append({
     files: ['src/routes/**/*.tsx', 'src/**/route.tsx'],
-    ignores: ['src/routes/**/-components/**/*.tsx', 'src/routes/**/-layout/**/*.tsx'],
     rules: {
       'siberiacancode/function-component-definition': [
         'error',

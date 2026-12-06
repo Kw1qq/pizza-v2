@@ -1,0 +1,103 @@
+:root {
+  --page-width: 1200px;
+  --page-gutter: clamp(16px, 4vw, 40px);
+}
+
+:root[data-mantine-color-scheme] {
+  --mantine-color-body: var(--color-background);
+  --mantine-color-text: var(--color-foreground);
+  --mantine-color-dimmed: var(--color-muted-foreground);
+  --mantine-color-error: var(--color-destructive-foreground);
+  --mantine-color-default: var(--color-secondary);
+  --mantine-color-default-hover: var(--color-secondary-hover);
+  --mantine-color-default-color: var(--color-secondary-foreground);
+  --mantine-color-default-border: var(--color-outline);
+  --mantine-primary-color-contrast: var(--color-primary-foreground);
+  --mantine-primary-color-filled: var(--color-primary);
+  --mantine-primary-color-filled-hover: var(--color-primary-hover);
+}
+
+/* Mantine palette indices 0–9 represent the design shades 50–900. */
+:root[data-mantine-color-scheme='light'] {
+  --color-background: var(--mantine-color-neutral-0);
+  --color-foreground: var(--mantine-color-neutral-9);
+  --color-surface: var(--mantine-color-neutral-7);
+  --color-surface-foreground: var(--mantine-color-neutral-1);
+  --color-primary: var(--mantine-color-neutral-9);
+  --color-primary-hover: var(--mantine-color-neutral-8);
+  --color-primary-foreground: var(--mantine-color-neutral-0);
+  --color-secondary: var(--mantine-color-neutral-1);
+  --color-secondary-hover: var(--mantine-color-neutral-2);
+  --color-secondary-foreground: var(--mantine-color-neutral-9);
+  --color-outline: var(--mantine-color-neutral-1);
+  --color-ghost-hover: var(--mantine-color-neutral-1);
+  --color-ghost-foreground: var(--mantine-color-neutral-9);
+  --color-muted: var(--mantine-color-neutral-2);
+  --color-muted-foreground: var(--mantine-color-neutral-6);
+  --color-accent-primary: var(--mantine-color-yellow-3);
+  --color-accent-primary-hover: var(--mantine-color-yellow-4);
+  --color-accent-secondary: var(--mantine-color-violet-5);
+  --color-accent-secondary-active: var(--mantine-color-violet-4);
+  --color-accent-tertiary: var(--mantine-color-neutral-9);
+  --color-accent-quaternary: var(--mantine-color-orange-6);
+  --color-accent-quinary: var(--mantine-color-pink-6);
+  --color-accent-senary: var(--mantine-color-olive-6);
+  --color-accent-senary-hover: var(--mantine-color-olive-5);
+  --color-accent-septenary: var(--mantine-color-blue-6);
+  --color-accent-foreground: var(--mantine-color-neutral-9);
+  --color-destructive-foreground: var(--mantine-color-red-5);
+  --color-destructive-background: var(--mantine-color-red-1);
+  --color-border-hard: var(--mantine-color-neutral-9);
+  --color-border-soft: var(--mantine-color-neutral-7);
+  --color-destructive-border: var(--mantine-color-red-5);
+  --color-ring: var(--mantine-color-neutral-3);
+  --color-ring-error: var(--mantine-color-red-3);
+  --color-input: var(--mantine-color-neutral-6);
+  --color-brand-hover: var(--mantine-color-orange-7);
+  --color-brand-foreground: var(--mantine-color-neutral-0);
+  --color-footer: var(--mantine-color-orange-0);
+  --color-footer-foreground: var(--mantine-color-orange-8);
+  --color-footer-border: var(--mantine-color-orange-1);
+}
+
+:root[data-mantine-color-scheme='dark'] {
+  --color-background: var(--mantine-color-neutral-9);
+  --color-foreground: var(--mantine-color-neutral-0);
+  --color-surface: var(--mantine-color-neutral-8);
+  --color-surface-foreground: var(--mantine-color-neutral-1);
+  --color-primary: var(--mantine-color-neutral-1);
+  --color-primary-hover: var(--mantine-color-neutral-2);
+  --color-primary-foreground: var(--mantine-color-neutral-9);
+  --color-secondary: var(--mantine-color-neutral-8);
+  --color-secondary-hover: var(--mantine-color-neutral-7);
+  --color-secondary-foreground: var(--mantine-color-neutral-0);
+  --color-outline: var(--mantine-color-neutral-7);
+  --color-ghost-hover: var(--mantine-color-neutral-8);
+  --color-ghost-foreground: var(--mantine-color-neutral-0);
+  --color-muted: var(--mantine-color-neutral-8);
+  --color-muted-foreground: var(--mantine-color-neutral-4);
+  --color-accent-primary: var(--mantine-color-yellow-4);
+  --color-accent-primary-hover: var(--mantine-color-yellow-3);
+  --color-accent-secondary: var(--mantine-color-violet-4);
+  --color-accent-secondary-active: var(--mantine-color-violet-5);
+  --color-accent-tertiary: var(--mantine-color-neutral-0);
+  --color-accent-quaternary: var(--mantine-color-orange-4);
+  --color-accent-quinary: var(--mantine-color-pink-4);
+  --color-accent-senary: var(--mantine-color-olive-4);
+  --color-accent-senary-hover: var(--mantine-color-olive-3);
+  --color-accent-septenary: var(--mantine-color-blue-4);
+  --color-accent-foreground: var(--mantine-color-neutral-0);
+  --color-destructive-foreground: var(--mantine-color-red-3);
+  --color-destructive-background: var(--mantine-color-red-9);
+  --color-border-hard: var(--mantine-color-neutral-2);
+  --color-border-soft: var(--mantine-color-neutral-8);
+  --color-destructive-border: var(--mantine-color-red-7);
+  --color-ring: var(--mantine-color-neutral-5);
+  --color-ring-error: var(--mantine-color-red-5);
+  --color-input: var(--mantine-color-neutral-7);
+  --color-brand-hover: var(--mantine-color-orange-3);
+  --color-brand-foreground: var(--mantine-color-neutral-9);
+  --color-footer: var(--mantine-color-orange-9);
+  --color-footer-foreground: var(--mantine-color-orange-1);
+  --color-footer-border: var(--mantine-color-orange-7);
+}
