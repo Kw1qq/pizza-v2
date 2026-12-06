@@ -1,10 +1,14 @@
 import { ActionIcon, Button, Chip } from '@mantine/core'
 
 import buttonClasses from './components/button.module.css'
+import actionIconClasses from './styles-components/action-icon.module.css'
 import chipClasses from './styles-components/chip.module.css'
 
 export const components = {
-  ActionIcon: ActionIcon.extend({ defaultProps: { radius: 'xl', variant: 'default' } }),
+  ActionIcon: ActionIcon.extend({
+    classNames: actionIconClasses,
+    defaultProps: { radius: 'md', size: 'md', variant: 'default' }
+  }),
   Button: Button.extend({
     classNames: buttonClasses,
     defaultProps: { radius: 'xl', size: 'md' }

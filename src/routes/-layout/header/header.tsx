@@ -52,13 +52,20 @@ export function Header() {
         <ActionIcon
           disabled
           aria-label='История заказов'
-          size={32}
+          radius='xl'
+          size='sm'
           title='История заказов пока недоступна'
         >
-          <History aria-hidden='true' size={20} />
+          <History aria-hidden='true' />
         </ActionIcon>
-        <ActionIcon disabled aria-label='Профиль' size={32} title='Профиль пока недоступен'>
-          <UserRound aria-hidden='true' size={20} />
+        <ActionIcon
+          disabled
+          aria-label='Профиль'
+          radius='xl'
+          size='sm'
+          title='Профиль пока недоступен'
+        >
+          <UserRound aria-hidden='true' />
         </ActionIcon>
         <Button
           disabled

@@ -39,15 +39,22 @@ export function CatalogCart({ lines, onChange, onClose, opened }: CatalogCartPro
                 <Text size='sm'>{formatPrice(item.price * quantity)}</Text>
               </div>
               <Group gap='xs' wrap='nowrap'>
-                <ActionIcon aria-label={`Убрать «${item.name}»`} onClick={() => onChange(item, -1)}>
-                  <Minus aria-hidden='true' size={16} />
+                <ActionIcon
+                  aria-label={`Убрать «${item.name}»`}
+                  radius='xl'
+                  size='sm'
+                  onClick={() => onChange(item, -1)}
+                >
+                  <Minus aria-hidden='true' />
                 </ActionIcon>
                 <Text>{quantity}</Text>
                 <ActionIcon
                   aria-label={`Добавить «${item.name}»`}
+                  radius='xl'
+                  size='sm'
                   onClick={() => onChange(item, 1)}
                 >
-                  <Plus aria-hidden='true' size={16} />
+                  <Plus aria-hidden='true' />
                 </ActionIcon>
               </Group>
             </div>

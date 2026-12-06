@@ -1,0 +1,13 @@
+.root {
+  --ai-size-sm: 32px;
+  --ai-size-md: 40px;
+  --ai-size-lg: 52px;
+  --ai-icon-size: 20px;
+
+  transition: var(--transition, none);
+}
+
+.root:where([data-size='sm'], [data-size='md'], [data-size='lg']) .icon > svg {
+  width: var(--ai-icon-size);
+  height: var(--ai-icon-size);
+}
