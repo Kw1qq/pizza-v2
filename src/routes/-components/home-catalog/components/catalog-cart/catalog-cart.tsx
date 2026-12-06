@@ -36,7 +36,7 @@ export function CatalogCart({ lines, onChange, onClose, opened }: CatalogCartPro
             <div key={item.id} className={classes.line}>
               <div>
                 <Text fw={700}>{item.name}</Text>
-                <Text size='sm'>{formatPrice(item.price * quantity)}</Text>
+                <Text variant='caption'>{formatPrice(item.price * quantity)}</Text>
               </div>
               <Group gap='xs' wrap='nowrap'>
                 <ActionIcon

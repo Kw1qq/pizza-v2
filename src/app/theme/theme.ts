@@ -17,11 +17,35 @@ export const theme = createTheme({
     fontWeight: '700',
     fontFamily,
     sizes: {
-      h1: { fontSize: '2rem', lineHeight: '1.25' },
-      h2: { fontSize: '2rem', lineHeight: '1.25' },
-      h3: { fontSize: '1.25rem', lineHeight: '1.4' }
+      h1: {
+        fontSize: 'var(--typography-heading-2xl-size)',
+        fontWeight: '800',
+        lineHeight: 'var(--typography-heading-2xl-leading)'
+      },
+      h2: {
+        fontSize: 'var(--typography-heading-xl-size)',
+        fontWeight: '800',
+        lineHeight: 'var(--typography-heading-xl-leading)'
+      },
+      h3: {
+        fontSize: 'var(--typography-heading-lg-size)',
+        lineHeight: 'var(--typography-heading-lg-leading)'
+      },
+      h4: {
+        fontSize: 'var(--typography-heading-md-size)',
+        lineHeight: 'var(--typography-heading-md-leading)'
+      },
+      h5: {
+        fontSize: 'var(--typography-title-lg-size)',
+        lineHeight: 'var(--typography-title-lg-leading)'
+      },
+      h6: {
+        fontSize: 'var(--typography-title-md-size)',
+        lineHeight: 'var(--typography-title-md-leading)'
+      }
     }
   },
+  lineHeights: { md: '1.5' },
   autoContrast: true,
   primaryColor: 'orange',
   primaryShade: { dark: 9, light: 6 },

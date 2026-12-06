@@ -1,0 +1,158 @@
+:root {
+  --typography-display-size: 170px;
+  --typography-display-leading: 170px;
+  --typography-display-pixel-size: 194px;
+  --typography-display-pixel-leading: 172px;
+  --typography-heading-2xl-size: 96px;
+  --typography-heading-2xl-leading: 96px;
+  --typography-heading-xl-size: 80px;
+  --typography-heading-xl-leading: 82px;
+  --typography-heading-xl-pixel-size: 82px;
+  --typography-heading-xl-pixel-leading: 82px;
+  --typography-heading-lg-size: 60px;
+  --typography-heading-lg-leading: 68px;
+  --typography-heading-md-size: 48px;
+  --typography-heading-md-leading: 48px;
+  --typography-title-lg-size: 32px;
+  --typography-title-lg-leading: 40px;
+  --typography-title-md-size: 24px;
+  --typography-title-md-leading: 32px;
+  --typography-body-lg-size: 24px;
+  --typography-body-lg-leading: 32px;
+  --typography-body-md-size: 18px;
+  --typography-body-md-leading: 26px;
+  --typography-body-sm-size: 16px;
+  --typography-body-sm-leading: 24px;
+  --typography-caption-size: 14px;
+  --typography-caption-leading: 22px;
+}
+
+body {
+  font-weight: 500;
+  letter-spacing: 0.005em;
+}
+
+.heading {
+  letter-spacing: 0;
+}
+
+.heading:where([data-size='h4'], [data-order='4']:not([data-size])) {
+  letter-spacing: -0.03em;
+}
+
+.heading:where([data-size='h6'], [data-order='6']:not([data-size])) {
+  letter-spacing: 0.005em;
+}
+
+.root[data-variant='display'] {
+  font-size: var(--typography-display-size);
+  font-weight: 700;
+  line-height: var(--typography-display-leading);
+  letter-spacing: 0;
+}
+
+.root[data-variant='display-pixel'] {
+  font-family: 'Pixelify Sans Variable', var(--mantine-font-family);
+  font-size: var(--typography-display-pixel-size);
+  font-weight: 500;
+  line-height: var(--typography-display-pixel-leading);
+  letter-spacing: 0;
+}
+
+.root[data-variant='heading-2xl'] {
+  font-size: var(--typography-heading-2xl-size);
+  font-weight: 800;
+  line-height: var(--typography-heading-2xl-leading);
+  letter-spacing: 0;
+}
+
+.root[data-variant='heading-xl'] {
+  font-size: var(--typography-heading-xl-size);
+  font-weight: 800;
+  line-height: var(--typography-heading-xl-leading);
+  letter-spacing: 0;
+}
+
+.root[data-variant='heading-xl-pixel'] {
+  font-family: 'Pixelify Sans Variable', var(--mantine-font-family);
+  font-size: var(--typography-heading-xl-pixel-size);
+  font-weight: 700;
+  line-height: var(--typography-heading-xl-pixel-leading);
+  letter-spacing: 0;
+}
+
+.root[data-variant='heading-lg'] {
+  font-size: var(--typography-heading-lg-size);
+  font-weight: 700;
+  line-height: var(--typography-heading-lg-leading);
+  letter-spacing: 0;
+}
+
+.root[data-variant='heading-md'] {
+  font-size: var(--typography-heading-md-size);
+  font-weight: 700;
+  line-height: var(--typography-heading-md-leading);
+  letter-spacing: -0.03em;
+}
+
+.root[data-variant='title-lg'] {
+  font-size: var(--typography-title-lg-size);
+  font-weight: 700;
+  line-height: var(--typography-title-lg-leading);
+  letter-spacing: 0;
+}
+
+.root[data-variant='title-md'] {
+  font-size: var(--typography-title-md-size);
+  font-weight: 700;
+  line-height: var(--typography-title-md-leading);
+  letter-spacing: 0.005em;
+}
+
+.root[data-variant='body-lg'] {
+  font-size: var(--typography-body-lg-size);
+  font-weight: 500;
+  line-height: var(--typography-body-lg-leading);
+  letter-spacing: 0.005em;
+}
+
+.root[data-variant='body-md'] {
+  font-size: var(--typography-body-md-size);
+  font-weight: 500;
+  line-height: var(--typography-body-md-leading);
+  letter-spacing: 0.005em;
+}
+
+.root[data-variant='body-sm'],
+.root[data-variant='link'] {
+  font-size: var(--typography-body-sm-size);
+  font-weight: 500;
+  line-height: var(--typography-body-sm-leading);
+  letter-spacing: 0.005em;
+}
+
+.root[data-variant='caption'] {
+  font-size: var(--typography-caption-size);
+  font-weight: 500;
+  line-height: var(--typography-caption-leading);
+  letter-spacing: 0.005em;
+}
+
+.root[data-variant='link'] {
+  text-decoration: underline;
+}
+
+@media (width < $mantine-breakpoint-sm) {
+  :root {
+    --typography-display-size: 56px;
+    --typography-display-leading: 56px;
+    --typography-display-pixel-size: 64px;
+    --typography-display-pixel-leading: 56px;
+    --typography-heading-2xl-size: 36px;
+    --typography-heading-2xl-leading: 36px;
+    --typography-heading-xl-size: 64px;
+    --typography-heading-xl-leading: 64px;
+    --typography-heading-xl-pixel-size: 68px;
+    --typography-heading-xl-pixel-leading: 64px;
+  }
+}
