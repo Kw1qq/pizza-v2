@@ -1,9 +1,10 @@
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 
+import { apiClient } from '@/api/client.server'
+
 import type { PizzaProduct } from '../types'
 
-import { apiClient } from '../../client.server'
 import { pizzaCategorySchema } from '../types'
 
 interface GetPizzaCatalogResponse {

@@ -2,7 +2,8 @@ import { SegmentedControl, useMantineColorScheme, VisuallyHidden } from '@mantin
 import { useMounted } from '@mantine/hooks'
 import { Monitor, MoonStar, Sun } from 'lucide-react'
 
-import { categories, categoryIds } from '../../-constants/catalog-categories'
+import { categories, categoryIds } from '@/routes/-constants/catalog-categories'
+
 import { Brand } from '../brand'
 
 import classes from './footer.module.css'

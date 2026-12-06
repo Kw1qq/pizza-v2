@@ -28,6 +28,22 @@ export default eslint({
   })
   .append(prettierRecommended)
   .append({
+    files: ['src/**/*.{ts,tsx}'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              message: 'Use the @/ alias when importing across two or more parent directories.',
+              regex: '^(?:\\.\\./){2}'
+            }
+          ]
+        }
+      ]
+    }
+  })
+  .append({
     files: ['src/routes/**/*.tsx', 'src/**/route.tsx'],
     rules: {
       'siberiacancode/function-component-definition': [

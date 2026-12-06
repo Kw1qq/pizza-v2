@@ -1,8 +1,8 @@
 import { createServerFn } from '@tanstack/react-start'
 
-import type { PizzaOrder } from '../types'
+import { apiClient, getSessionHeaders } from '@/api/client.server'
 
-import { apiClient, getSessionHeaders } from '../../client.server'
+import type { PizzaOrder } from '../types'
 
 interface GetPizzaOrdersResponse {
   orders: PizzaOrder[]

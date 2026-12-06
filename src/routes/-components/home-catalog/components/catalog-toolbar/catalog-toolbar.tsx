@@ -2,7 +2,7 @@ import { Button } from '@mantine/core'
 import { ShoppingBasket } from 'lucide-react'
 import { useSyncExternalStore } from 'react'
 
-import { categories, categoryIds } from '../../../../-constants/catalog-categories'
+import { categories, categoryIds } from '@/routes/-constants/catalog-categories'
 
 import classes from './catalog-toolbar.module.css'
 

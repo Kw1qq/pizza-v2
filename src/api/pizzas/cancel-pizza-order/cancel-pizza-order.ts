@@ -1,8 +1,9 @@
 import { createServerFn } from '@tanstack/react-start'
 
+import { apiClient, getSessionHeaders } from '@/api/client.server'
+
 import type { PizzaOrderResponse } from '../types'
 
-import { apiClient, getSessionHeaders } from '../../client.server'
 import { pizzaOrderIdSchema } from '../types'
 
 export const cancelPizzaOrder = createServerFn({ method: 'POST' })

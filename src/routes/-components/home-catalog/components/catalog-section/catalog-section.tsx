@@ -1,12 +1,11 @@
 import { Text, Title } from '@mantine/core'
 
 import type { PizzaCategory } from '@/api/pizzas/types'
+import type { CatalogItem } from '@/routes/-types/catalog-item'
 
 import promotion from '@/assets/promotion.png'
+import { categories } from '@/routes/-constants/catalog-categories'
 
-import type { CatalogItem } from '../../../../-types/catalog-item'
-
-import { categories } from '../../../../-constants/catalog-categories'
 import { ProductCard } from '../product-card'
 
 import classes from './catalog-section.module.css'

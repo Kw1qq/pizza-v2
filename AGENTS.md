@@ -7,6 +7,7 @@ Use React, strict TypeScript, TanStack Start and Query, Mantine, Lucide, React H
 - `src/app` holds the router, QueryClient factory, and Mantine theme. TanStack generates `src/app/routeTree.gen.ts` from the route files.
 - `src/routes` holds file-based routes and their implementation. `src/routes/-layout` holds site-wide layout components.
 - Reserve `src/shared` for UI components used across pages. Put reusable functions in `src/utils`, Zustand stores in `src/store`, and static assets in `src/assets`.
+- Use the `@/` alias for imports that would traverse two or more parent directories. Keep nearby imports relative.
 
 ## Guides
 

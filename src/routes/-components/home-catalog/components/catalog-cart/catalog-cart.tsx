@@ -1,9 +1,9 @@
 import { ActionIcon, Drawer, Group, Stack, Text } from '@mantine/core'
 import { Minus, Plus } from 'lucide-react'
 
-import type { CatalogItem } from '../../../../-types/catalog-item'
+import type { CatalogItem } from '@/routes/-types/catalog-item'
 
-import { formatPrice } from '../../../../../utils/format-price'
+import { formatPrice } from '@/utils/format-price'
 
 import classes from './catalog-cart.module.css'
 

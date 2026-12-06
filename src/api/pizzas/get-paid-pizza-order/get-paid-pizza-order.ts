@@ -1,9 +1,9 @@
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 
-import type { PizzaOrderResponse } from '../types'
+import { apiClient } from '@/api/client.server'
 
-import { apiClient } from '../../client.server'
+import type { PizzaOrderResponse } from '../types'
 
 export const getPaidPizzaOrder = createServerFn({ method: 'POST' })
   .validator(z.object({ token: z.string().min(1) }))

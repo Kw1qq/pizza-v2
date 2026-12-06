@@ -1,9 +1,10 @@
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 
+import { apiClient } from '@/api/client.server'
+
 import type { PizzaCommission } from '../types'
 
-import { apiClient } from '../../client.server'
 import { pizzaOrderedItemSchema } from '../types'
 
 const calculatePizzaOrderSchema = z.object({ items: z.array(pizzaOrderedItemSchema) })
