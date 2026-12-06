@@ -8,6 +8,7 @@ import { calculatePizzaOrder } from './calculate-pizza-order'
 export function calculatePizzaOrderQueryOptions(input: CalculatePizzaOrderInput) {
   return queryOptions({
     queryFn: ({ signal }) => calculatePizzaOrder({ data: input, signal }),
-    queryKey: pizzaQueryKeys.calculate(input)
+    queryKey: pizzaQueryKeys.calculate(input),
+    staleTime: 0
   })
 }

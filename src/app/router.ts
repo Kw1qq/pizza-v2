@@ -8,6 +8,10 @@ export function getRouter() {
   const queryClient = createQueryClient()
   const router = createRouter({
     context: { queryClient },
+    defaultPreload: 'intent',
+    defaultPreloadDelay: 100,
+    defaultPreloadStaleTime: 0,
+    defaultStaleTime: 0,
     routeTree,
     scrollRestoration: true
   })
