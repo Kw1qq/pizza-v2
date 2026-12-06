@@ -3,7 +3,12 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  plugins: [tanstackStart({ router: { generatedRouteTree: 'app/routeTree.gen.ts' } }), react()],
+  plugins: [
+    tanstackStart({
+      router: { entry: 'app/router.ts', generatedRouteTree: 'app/routeTree.gen.ts' }
+    }),
+    react()
+  ],
   resolve: { tsconfigPaths: true },
   server: { port: 3000 }
 })

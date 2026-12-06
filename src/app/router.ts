@@ -1,11 +1,11 @@
-import { QueryClient } from '@tanstack/react-query'
 import { createRouter } from '@tanstack/react-router'
 import { setupRouterSsrQueryIntegration } from '@tanstack/react-router-ssr-query'
 
-import { routeTree } from './app/routeTree.gen'
+import { createQueryClient } from './query-client'
+import { routeTree } from './routeTree.gen'
 
 export function getRouter() {
-  const queryClient = new QueryClient()
+  const queryClient = createQueryClient()
   const router = createRouter({
     context: { queryClient },
     routeTree,
