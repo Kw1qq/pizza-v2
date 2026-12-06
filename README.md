@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-Откройте [http://localhost:3000](http://localhost:3000).
+Откройте [http://localhost:3003](http://localhost:3003).
 
 Axios использует `https://juniorsbootcamp.ru/api` по умолчанию. Чтобы указать другой сервер, скопируйте `.env.example` в `.env.local` и задайте `VITE_API_BASE_URL`. [Документация API](https://juniorsbootcamp.ru/api/rest#tag/pizzas)
 

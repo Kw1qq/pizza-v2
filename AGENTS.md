@@ -1,29 +1,26 @@
 # Repository Guidelines
 
-## Stack & Application Setup
+## Stack and layout
 
 Use React, strict TypeScript, TanStack Start and Query, Mantine, Lucide, React Hook Form, Zod, Axios, and Zustand.
 
-- `src/app/router.ts` creates the router and calls `src/app/query-client.ts` for an isolated QueryClient. TanStack generates `src/app/routeTree.gen.ts`.
-- In `src/app/theme`, put Mantine colors in `palette.ts`, component defaults in `components.ts`, and component CSS overrides in `styles-components/*.module.css`. Compose the theme in `theme.ts` and pass it to the root `MantineProvider`.
-- Put utility functions in `src/utils`, Zustand stores in `src/store`, and static assets in `src/assets`.
+- `src/app` holds the router, QueryClient factory, and Mantine theme. TanStack generates `src/app/routeTree.gen.ts` from the route files.
+- `src/routes` holds file-based routes and their implementation. `src/routes/-layout` holds site-wide layout components.
+- Reserve `src/shared` for UI components used across pages. Put reusable functions in `src/utils`, Zustand stores in `src/store`, and static assets in `src/assets`.
 
-## Routes & Components
+## Guides
 
-The home page is `src/routes/index.tsx`. Give other routes their own directory with `index.tsx`, an optional `route.tsx` for a layout, and `-components` for page-local UI. Put site-wide layout in `src/routes/-layout` and UI reused across pages in `src/shared`. Directories prefixed with `-` are skipped by the route generator.
+- Read [Routes, components, and styles](docs/ui.md) when working on routes, layout, or the Mantine theme.
+- Read [API, queries, and SSR](docs/data.md) when working on server functions, route loaders, or query caching.
 
-Use named function declarations, PascalCase component names, and kebab-case filenames. Give each component its own folder, such as `header/` with `header.tsx`, `header.module.css`, and an `index.ts` re-export.
+## Development and verification
 
-## API Conventions
+- Use Node.js 22.22.2+ in the 22 series or 24.15+. Run `npm ci`, then `npm run dev` and open `http://localhost:3003`.
+- Run `npm run typecheck`, `npm run lint`, `npm run format:check`, and `npm run build`. Use `npm run format` to format and `npm run preview` to serve the build. Prettier uses two spaces, single quotes in TypeScript and JSX, and omits semicolons.
+- Smoke-test affected routes in the browser or through SSR. Use a mock backend for payment and cancellation checks. The project has no automated test runner or coverage threshold.
 
-Group requests in `src/api/<entity>/<operation>/`. Pair `<operation>.ts`, a TanStack Start server function, with `<operation>-query-options.ts` or `<operation>-mutation-options.ts`. Keep types near the operation, at the entity level when shared, or in `src/api/types` for cross-entity types. Centralize query keys in an entity-level factory for lookups and invalidation. Use `src/api/client.server.ts` for Axios and the `.server.ts` suffix for server-only modules. Validate inputs with Zod.
+## Commits and pull requests
 
-## Development & Verification
-
-- Use Node.js 22.22.2+ in the 22 series or 24.15+. Run `npm ci`, then `npm run dev` for Vite on port 3000.
-- Run `npm run typecheck`, `npm run lint`, `npm run format:check`, and `npm run build`. Use `npm run format` to format and `npm run preview` to serve the build. Prettier uses two spaces, single quotes, and no semicolons.
-- There is no automated test runner or coverage threshold. Smoke-test affected routes and mock payment or cancellation calls. Override `VITE_API_BASE_URL` in `.env.local` using `.env.example`. Treat `VITE_*` values as public.
-
-## Commits & Pull Requests
-
-Ask for clarification when scope or behavior is unclear. Make focused commits using prefixes such as `feat(api):` and `refactor(app):`. When asked to push, use the confirmed branch and repository. In PRs, summarize the change and checks, link relevant issues, and include screenshots for visible UI changes.
+- Review the diff and commit completed changes in focused groups. Use prefixes such as `feat(api):`, `refactor(app):`, `chore(css):`, and `docs:`. Check the working tree after committing.
+- Ask for clarification when scope or behavior is unclear. Push on request to the confirmed branch and repository.
+- In pull requests, summarize the changes and verification, link relevant issues, and include screenshots for visible UI changes.
