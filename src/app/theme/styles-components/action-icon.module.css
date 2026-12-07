@@ -3,6 +3,7 @@
   --ai-size-md: 40px;
   --ai-size-lg: 52px;
   --ai-icon-size: 20px;
+  border: 0;
 
   transition: var(--transition, none);
 }

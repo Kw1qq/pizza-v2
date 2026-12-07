@@ -33,11 +33,6 @@
   width: min(rem(300px), calc(100vw - 2 * var(--page-gutter)));
 }
 
-.iconButton {
-  flex-shrink: 0;
-  border: 0;
-}
-
 @media (width < $mantine-breakpoint-sm) {
   .actions > .address {
     --button-padding-x-md: var(--button-padding-x-sm);

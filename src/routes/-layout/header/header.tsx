@@ -37,6 +37,7 @@ export function Header() {
                 }
               })}
               className={classes.address}
+              size='sm'
               variant='subtle'
               onClick={() => setAddressOpened((opened) => !opened)}
             >
@@ -63,7 +64,6 @@ export function Header() {
         </Popover>
         <ActionIcon
           aria-label='История заказов'
-          className={classes.iconButton}
           radius='xl'
           size='sm'
           title='История заказов пока недоступна'
@@ -74,7 +74,6 @@ export function Header() {
         </ActionIcon>
         <ActionIcon
           aria-label='Профиль'
-          className={classes.iconButton}
           radius='xl'
           size='sm'
           title='Профиль пока недоступен'
@@ -91,7 +90,6 @@ export function Header() {
         </ActionIcon>
         <Button
           className={classes.signIn}
-          size='md'
           title='Вход пока недоступен'
           variant='light'
           visibleFrom='sm'
