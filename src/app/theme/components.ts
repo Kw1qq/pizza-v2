@@ -1,8 +1,9 @@
-import { ActionIcon, Button, Chip } from '@mantine/core'
+import { ActionIcon, Button, Chip, SegmentedControl } from '@mantine/core'
 
 import actionIconClasses from './styles-components/action-icon.module.css'
 import buttonClasses from './styles-components/button.module.css'
 import chipClasses from './styles-components/chip.module.css'
+import segmentedControlClasses from './styles-components/segmented-control.module.css'
 
 export const components = {
   ActionIcon: ActionIcon.extend({
@@ -13,5 +14,13 @@ export const components = {
     classNames: buttonClasses,
     defaultProps: { radius: 'xl', size: 'md' }
   }),
-  Chip: Chip.extend({ classNames: chipClasses })
+  Chip: Chip.extend({ classNames: chipClasses }),
+  SegmentedControl: SegmentedControl.extend({
+    classNames: segmentedControlClasses,
+    defaultProps: { radius: 'xl', withItemsBorders: false },
+    vars: (_, { variant }) =>
+      variant === 'theme-switcher'
+        ? { root: { '--sc-color': 'var(--color-accent-quaternary)', '--sc-shadow': 'none' } }
+        : { root: {} }
+  })
 }

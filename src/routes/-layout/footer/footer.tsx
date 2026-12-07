@@ -44,7 +44,7 @@ export function Footer() {
             {
               label: (
                 <>
-                  <Sun aria-hidden='true' size={20} strokeWidth={1.5} />
+                  <Sun aria-hidden='true' />
                   <VisuallyHidden>Светлая</VisuallyHidden>
                 </>
               ),
@@ -53,7 +53,7 @@ export function Footer() {
             {
               label: (
                 <>
-                  <Monitor aria-hidden='true' size={20} strokeWidth={1.5} />
+                  <Monitor aria-hidden='true' />
                   <VisuallyHidden>Системная</VisuallyHidden>
                 </>
               ),
@@ -62,7 +62,7 @@ export function Footer() {
             {
               label: (
                 <>
-                  <MoonStar aria-hidden='true' size={20} strokeWidth={1.5} />
+                  <MoonStar aria-hidden='true' />
                   <VisuallyHidden>Тёмная</VisuallyHidden>
                 </>
               ),
@@ -70,11 +70,9 @@ export function Footer() {
             }
           ]}
           aria-label='Цветовая тема'
-          classNames={{ label: classes.schemeLabel, root: classes.scheme }}
-          color='var(--color-accent-quaternary)'
-          radius='xl'
+          className={classes.scheme}
           value={mounted ? colorScheme : 'light'}
-          withItemsBorders={false}
+          variant='theme-switcher'
           onChange={setColorScheme}
         />
       </div>
