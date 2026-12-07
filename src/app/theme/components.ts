@@ -15,12 +15,5 @@ export const components = {
     defaultProps: { radius: 'xl', size: 'md' }
   }),
   Chip: Chip.extend({ classNames: chipClasses }),
-  SegmentedControl: SegmentedControl.extend({
-    classNames: segmentedControlClasses,
-    defaultProps: { radius: 'xl', withItemsBorders: false },
-    vars: (_, { variant }) =>
-      variant === 'theme-switcher'
-        ? { root: { '--sc-color': 'var(--color-accent-quaternary)', '--sc-shadow': 'none' } }
-        : { root: {} }
-  })
+  SegmentedControl: SegmentedControl.extend({ classNames: segmentedControlClasses })
 }

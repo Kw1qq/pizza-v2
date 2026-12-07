@@ -1,11 +1,4 @@
-.root[data-variant='theme-switcher'] {
-  gap: 4px;
-  padding: 3px;
-  border: 1px solid var(--color-footer-border);
-  background: transparent;
-}
-
-.root[data-variant='theme-switcher'] .label {
+.root[data-variant='icon'] .label {
   display: grid;
   width: 32px;
   height: 32px;
@@ -13,15 +6,7 @@
   place-items: center;
 }
 
-.root[data-variant='theme-switcher'] .label:not([data-disabled]) {
-  color: var(--color-accent-quaternary);
-}
-
-.root[data-variant='theme-switcher'] .label[data-active] {
-  color: var(--color-brand-foreground);
-}
-
-.root[data-variant='theme-switcher'] .innerLabel > svg {
+.root[data-variant='icon'] .innerLabel > svg {
   display: block;
   width: 20px;
   height: 20px;

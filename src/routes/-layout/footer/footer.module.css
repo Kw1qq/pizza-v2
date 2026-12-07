@@ -62,9 +62,19 @@
   font-size: var(--mantine-font-size-sm);
 }
 
-.scheme {
+.bottom .scheme {
   flex: none;
   margin-left: auto;
+  border: 1px solid var(--color-footer-border);
+  background: transparent;
+}
+
+.scheme .schemeLabel:not([data-disabled]) {
+  color: var(--color-accent-quaternary);
+}
+
+.scheme .schemeLabel[data-active] {
+  color: var(--color-brand-foreground);
 }
 
 @media (width < $mantine-breakpoint-md) {
@@ -100,7 +110,7 @@
     margin-top: 28px;
   }
 
-  .scheme {
+  .bottom .scheme {
     margin-left: 0;
   }
 }

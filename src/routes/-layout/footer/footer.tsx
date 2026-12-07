@@ -70,9 +70,12 @@ export function Footer() {
             }
           ]}
           aria-label='Цветовая тема'
-          className={classes.scheme}
+          classNames={{ label: classes.schemeLabel, root: classes.scheme }}
+          color='var(--color-accent-quaternary)'
+          radius='xl'
           value={hydrated ? colorScheme : 'light'}
-          variant='theme-switcher'
+          variant='icon'
+          withItemsBorders={false}
           onChange={setColorScheme}
         />
       </div>
