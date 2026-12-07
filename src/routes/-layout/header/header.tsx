@@ -1,7 +1,9 @@
-import { ActionIcon, Button, Popover, TextInput } from '@mantine/core'
+import { ActionIcon, Box, Button, Popover, TextInput } from '@mantine/core'
 import { useLocalStorage } from '@mantine/hooks'
 import { ChevronDown, History, UserRound } from 'lucide-react'
 import { useState } from 'react'
+
+import profileAvatar from '@/assets/profile-avatar.png'
 
 import { Brand } from '../brand'
 
@@ -13,11 +15,13 @@ export function Header() {
 
   return (
     <header className={classes.header}>
-      <Brand />
+      <Box visibleFrom='sm'>
+        <Brand />
+      </Box>
       <div className={classes.actions}>
         <Popover
           opened={addressOpened}
-          position='bottom-end'
+          position='bottom-start'
           shadow='md'
           onChange={setAddressOpened}
         >
@@ -26,7 +30,8 @@ export function Header() {
               rightSection={
                 <ChevronDown aria-hidden='true' className={classes.addressIcon} size={14} />
               }
-              className={classes.address}
+              classNames={{ label: classes.addressLabel, root: classes.address }}
+              size='sm'
               variant='subtle'
               onClick={() => setAddressOpened((opened) => !opened)}
             >
@@ -58,20 +63,35 @@ export function Header() {
           size='sm'
           title='История заказов пока недоступна'
           variant='filled'
+          visibleFrom='sm'
         >
           <History aria-hidden='true' />
         </ActionIcon>
         <ActionIcon
           aria-label='Профиль'
+          className={classes.profile}
           color='neutral.1'
           radius='xl'
           size='sm'
           title='Профиль пока недоступен'
           variant='filled'
         >
-          <UserRound aria-hidden='true' />
+          <UserRound aria-hidden='true' className={classes.profileIcon} />
+          <img
+            alt=''
+            className={classes.profileAvatar}
+            height={32}
+            src={profileAvatar}
+            width={32}
+          />
         </ActionIcon>
-        <Button size='md' title='Вход пока недоступен' variant='light'>
+        <Button
+          className={classes.signIn}
+          size='md'
+          title='Вход пока недоступен'
+          variant='light'
+          visibleFrom='sm'
+        >
           Войти
         </Button>
       </div>

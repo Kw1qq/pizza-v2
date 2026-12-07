@@ -1,9 +1,7 @@
 .header {
   display: flex;
   width: min(var(--page-width), calc(100% - 2 * var(--page-gutter)));
-  min-height: 40px;
-  margin: 76px auto 60px;
-  padding-inline: 12px;
+  margin: 24px auto 32px;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -11,12 +9,23 @@
 
 .actions {
   display: flex;
+  flex: 1;
+  min-width: 0;
   align-items: center;
-  gap: 16px;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .address {
-  color: var(--mantine-color-text);
+  min-width: 0;
+  padding-inline: 0;
+  color: var(--color-foreground);
+}
+
+.addressLabel {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .addressIcon {
@@ -24,27 +33,39 @@
 }
 
 .addressDropdown {
-  width: min(300px, calc(100vw - 32px));
+  width: min(rem(300px), calc(100vw - 2 * var(--page-gutter)));
 }
 
-@media (max-width: 700px) {
+.profile {
+  flex-shrink: 0;
+}
+
+@media (width < $mantine-breakpoint-sm) {
+  .profileIcon {
+    display: none;
+  }
+}
+
+@media (width >= $mantine-breakpoint-sm) {
   .header {
-    margin-block: 24px 32px;
-    padding-inline: 0;
+    min-height: 64px;
+    margin-block: 76px 60px;
+    padding-inline: 12px;
+    border-radius: var(--mantine-radius-xl);
+    background-color: var(--color-background);
   }
 
   .actions {
-    gap: 8px;
-    min-width: 0;
+    justify-content: flex-end;
+    gap: 16px;
   }
 
-  .actions > :global(.mantine-Button-root) {
-    --button-padding-x-md: var(--button-padding-x-sm);
-
-    min-width: 0;
+  .signIn {
+    flex-shrink: 0;
+    margin-inline-start: 8px;
   }
 
-  .actions :global(.mantine-ActionIcon-root) {
+  .profileAvatar {
     display: none;
   }
 }
