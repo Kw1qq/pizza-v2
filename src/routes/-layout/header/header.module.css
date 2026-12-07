@@ -18,7 +18,6 @@
 
 .address {
   min-width: 0;
-  color: var(--mantine-color-text);
 }
 
 .addressLabel {

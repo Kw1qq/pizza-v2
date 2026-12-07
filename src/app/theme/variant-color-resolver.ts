@@ -12,9 +12,9 @@ export const variantColorResolver: VariantColorsResolver = (input) => {
   if (parsedColor.isThemeColor && parsedColor.color === 'orange' && input.variant === 'light') {
     return {
       ...defaultResolvedColors,
-      background: 'var(--mantine-color-orange-0)',
-      hover: 'var(--mantine-color-orange-2)',
-      color: 'var(--mantine-color-orange-6)'
+      background: 'var(--color-brand-light)',
+      hover: 'var(--color-brand-light-hover)',
+      color: 'var(--color-brand-light-foreground)'
     }
   }
 

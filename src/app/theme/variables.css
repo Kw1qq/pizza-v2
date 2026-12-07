@@ -28,7 +28,7 @@ body {
   letter-spacing: 0;
 }
 
-/* :root[data-mantine-color-scheme] {
+:root[data-mantine-color-scheme] {
   --mantine-color-body: var(--color-background);
   --mantine-color-text: var(--color-foreground);
   --mantine-color-dimmed: var(--color-muted-foreground);
@@ -37,10 +37,7 @@ body {
   --mantine-color-default-hover: var(--color-secondary-hover);
   --mantine-color-default-color: var(--color-secondary-foreground);
   --mantine-color-default-border: var(--color-outline);
-  --mantine-primary-color-contrast: var(--color-primary-foreground);
-  --mantine-primary-color-filled: var(--color-primary);
-  --mantine-primary-color-filled-hover: var(--color-primary-hover);
-} */
+}
 
 /* Mantine palette indices 0–9 represent the design shades 50–900. */
 :root[data-mantine-color-scheme='light'] {
@@ -57,6 +54,9 @@ body {
   --color-outline: var(--mantine-color-neutral-1);
   --color-ghost-hover: var(--mantine-color-neutral-1);
   --color-ghost-foreground: var(--mantine-color-neutral-9);
+  --color-brand-light: var(--mantine-color-orange-0);
+  --color-brand-light-hover: var(--mantine-color-orange-1);
+  --color-brand-light-foreground: var(--mantine-color-orange-7);
   --color-muted: var(--mantine-color-neutral-2);
   --color-muted-foreground: var(--mantine-color-neutral-6);
   --color-accent-primary: var(--mantine-color-yellow-3);
@@ -94,11 +94,18 @@ body {
   --color-primary-hover: var(--mantine-color-neutral-2);
   --color-primary-foreground: var(--mantine-color-neutral-9);
   --color-secondary: var(--mantine-color-neutral-8);
-  --color-secondary-hover: var(--mantine-color-neutral-7);
+  --color-secondary-hover: color-mix(
+    in srgb,
+    var(--mantine-color-neutral-8) 60%,
+    var(--mantine-color-neutral-7)
+  );
   --color-secondary-foreground: var(--mantine-color-neutral-0);
   --color-outline: var(--mantine-color-neutral-7);
   --color-ghost-hover: var(--mantine-color-neutral-8);
   --color-ghost-foreground: var(--mantine-color-neutral-0);
+  --color-brand-light: var(--mantine-color-orange-9);
+  --color-brand-light-hover: var(--mantine-color-orange-8);
+  --color-brand-light-foreground: var(--mantine-color-orange-1);
   --color-muted: var(--mantine-color-neutral-8);
   --color-muted-foreground: var(--mantine-color-neutral-4);
   --color-accent-primary: var(--mantine-color-yellow-4);

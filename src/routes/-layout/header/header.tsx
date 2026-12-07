@@ -30,6 +30,12 @@ export function Header() {
               rightSection={
                 <ChevronDown aria-hidden='true' className={classes.addressIcon} size={14} />
               }
+              vars={() => ({
+                root: {
+                  '--button-color': 'var(--color-ghost-foreground)',
+                  '--button-hover': 'var(--color-ghost-hover)'
+                }
+              })}
               className={classes.address}
               variant='subtle'
               onClick={() => setAddressOpened((opened) => !opened)}
@@ -57,11 +63,10 @@ export function Header() {
         </Popover>
         <ActionIcon
           aria-label='История заказов'
-          color='neutral.1'
           radius='xl'
           size='sm'
           title='История заказов пока недоступна'
-          variant='filled'
+          variant='default'
           visibleFrom='sm'
         >
           <History aria-hidden='true' />
@@ -69,11 +74,10 @@ export function Header() {
         <ActionIcon
           aria-label='Профиль'
           className={classes.profile}
-          color='neutral.1'
           radius='xl'
           size='sm'
           title='Профиль пока недоступен'
-          variant='filled'
+          variant='default'
         >
           <UserRound aria-hidden='true' className={classes.profileIcon} />
           <img
