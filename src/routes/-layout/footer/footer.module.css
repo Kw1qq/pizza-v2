@@ -69,6 +69,16 @@
   background: transparent;
 }
 
+.schemeLabel {
+  width: 32px;
+  height: 32px;
+}
+
+.schemeLabel svg {
+  width: 20px;
+  height: 20px;
+}
+
 .scheme .schemeLabel:not([data-disabled]) {
   color: var(--color-accent-quaternary);
 }

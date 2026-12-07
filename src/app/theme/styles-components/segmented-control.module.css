@@ -1,14 +1,10 @@
 .root[data-variant='icon'] .label {
   display: grid;
-  width: 32px;
-  height: 32px;
-  padding: 0;
+  padding: 6px;
   place-items: center;
 }
 
 .root[data-variant='icon'] .innerLabel > svg {
   display: block;
-  width: 20px;
-  height: 20px;
   stroke-width: 1.5;
 }
