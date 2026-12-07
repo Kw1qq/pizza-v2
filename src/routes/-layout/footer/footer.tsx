@@ -15,10 +15,11 @@ export function Footer() {
   return (
     <footer className={classes.root}>
       <div className={classes.columns}>
-        <div>
+        <div className={classes.brand}>
           <Brand />
           <div>Пиццерия</div>
         </div>
+        <div className={classes.delivery}>Доставка пиццы по всему миру</div>
         <nav aria-label='Меню в подвале' className={classes.column}>
           <div className={classes.heading}>Меню</div>
           {categoryIds.map((id) => (
@@ -34,22 +35,16 @@ export function Footer() {
           <span>Обратная связь</span>
           <span>Контакты</span>
         </div>
-        <div className={classes.heading}>Доставка пиццы по всему миру</div>
       </div>
       <div className={classes.bottom}>
         <span>Политика конфиденциальности</span>
         <span>Пользовательское соглашение</span>
         <SegmentedControl
-          classNames={{
-            indicator: classes.indicator,
-            label: classes.schemeLabel,
-            root: classes.scheme
-          }}
           data={[
             {
               label: (
                 <>
-                  <Sun aria-hidden='true' size={18} />
+                  <Sun aria-hidden='true' size={20} strokeWidth={1.5} />
                   <VisuallyHidden>Светлая</VisuallyHidden>
                 </>
               ),
@@ -58,7 +53,7 @@ export function Footer() {
             {
               label: (
                 <>
-                  <Monitor aria-hidden='true' size={18} />
+                  <Monitor aria-hidden='true' size={20} strokeWidth={1.5} />
                   <VisuallyHidden>Системная</VisuallyHidden>
                 </>
               ),
@@ -67,7 +62,7 @@ export function Footer() {
             {
               label: (
                 <>
-                  <MoonStar aria-hidden='true' size={18} />
+                  <MoonStar aria-hidden='true' size={20} strokeWidth={1.5} />
                   <VisuallyHidden>Тёмная</VisuallyHidden>
                 </>
               ),
@@ -75,8 +70,11 @@ export function Footer() {
             }
           ]}
           aria-label='Цветовая тема'
+          classNames={{ label: classes.schemeLabel, root: classes.scheme }}
+          color='var(--color-accent-quaternary)'
           radius='xl'
           value={mounted ? colorScheme : 'light'}
+          withItemsBorders={false}
           onChange={setColorScheme}
         />
       </div>
