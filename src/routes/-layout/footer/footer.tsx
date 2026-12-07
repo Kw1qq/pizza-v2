@@ -1,5 +1,5 @@
 import { SegmentedControl, useMantineColorScheme, VisuallyHidden } from '@mantine/core'
-import { useMounted } from '@mantine/hooks'
+import { useHydrated } from '@tanstack/react-router'
 import { Monitor, MoonStar, Sun } from 'lucide-react'
 
 import { categories, categoryIds } from '@/routes/-constants/catalog-categories'
@@ -10,7 +10,7 @@ import classes from './footer.module.css'
 
 export function Footer() {
   const { colorScheme, setColorScheme } = useMantineColorScheme()
-  const mounted = useMounted()
+  const hydrated = useHydrated()
 
   return (
     <footer className={classes.root}>
@@ -71,7 +71,7 @@ export function Footer() {
           ]}
           aria-label='Цветовая тема'
           className={classes.scheme}
-          value={mounted ? colorScheme : 'light'}
+          value={hydrated ? colorScheme : 'light'}
           variant='theme-switcher'
           onChange={setColorScheme}
         />
