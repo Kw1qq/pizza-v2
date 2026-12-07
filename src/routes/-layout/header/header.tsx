@@ -63,6 +63,7 @@ export function Header() {
         </Popover>
         <ActionIcon
           aria-label='История заказов'
+          className={classes.iconButton}
           radius='xl'
           size='sm'
           title='История заказов пока недоступна'
@@ -73,7 +74,7 @@ export function Header() {
         </ActionIcon>
         <ActionIcon
           aria-label='Профиль'
-          className={classes.profile}
+          className={classes.iconButton}
           radius='xl'
           size='sm'
           title='Профиль пока недоступен'

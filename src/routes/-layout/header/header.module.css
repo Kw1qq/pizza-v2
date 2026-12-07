@@ -33,8 +33,9 @@
   width: min(rem(300px), calc(100vw - 2 * var(--page-gutter)));
 }
 
-.profile {
+.iconButton {
   flex-shrink: 0;
+  border: 0;
 }
 
 @media (width < $mantine-breakpoint-sm) {
