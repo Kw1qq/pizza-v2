@@ -14,48 +14,29 @@ export const theme = createTheme({
   cursorType: 'pointer',
   fontFamily,
   fontSizes: {
-    sm: 'var(--font-size-caption)',
-    md: 'var(--font-size-body-sm)',
-    lg: 'var(--font-size-body-md)',
-    xl: 'var(--font-size-body-lg)'
+    xs: 'var(--font-size-xs)',
+    sm: 'var(--font-size-sm)',
+    md: 'var(--font-size-md)',
+    lg: 'var(--font-size-lg)',
+    xl: 'var(--font-size-xl)'
   },
   headings: {
     fontWeight: '700',
     fontFamily,
     sizes: {
       h1: {
-        fontSize: 'var(--font-size-heading-2xl)',
-        fontWeight: '800',
-        lineHeight: 'var(--line-height-heading-2xl)'
+        fontSize: 'var(--font-size-heading)',
+        lineHeight: 'var(--line-height-heading)'
       },
       h2: {
-        fontSize: 'var(--font-size-heading-xl)',
-        fontWeight: '800',
-        lineHeight: 'var(--line-height-heading-xl)'
+        fontSize: 'var(--font-size-heading)',
+        lineHeight: 'var(--line-height-heading)'
       },
       h3: {
-        fontSize: 'var(--font-size-heading-lg)',
-        lineHeight: 'var(--line-height-heading-lg)'
-      },
-      h4: {
-        fontSize: 'var(--font-size-heading-md)',
-        lineHeight: 'var(--line-height-heading-md)'
-      },
-      h5: {
-        fontSize: 'var(--font-size-title-lg)',
-        lineHeight: 'var(--line-height-title-lg)'
-      },
-      h6: {
-        fontSize: 'var(--font-size-title-md)',
-        lineHeight: 'var(--line-height-title-md)'
+        fontSize: 'var(--font-size-xl)',
+        lineHeight: 'var(--line-height-title)'
       }
     }
-  },
-  lineHeights: {
-    sm: 'var(--line-height-caption)',
-    md: 'var(--line-height-body-sm)',
-    lg: 'var(--line-height-body-md)',
-    xl: 'var(--line-height-body-lg)'
   },
   autoContrast: true,
   primaryColor: 'orange',

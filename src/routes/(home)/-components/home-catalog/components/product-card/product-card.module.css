@@ -40,12 +40,14 @@
   padding-inline: 16px;
   background: var(--color-accent-quaternary);
   color: var(--color-brand-foreground);
+  font-size: var(--font-size-product-badge);
   text-transform: none;
 }
 
 .name {
   min-height: 2.8em;
   margin-block: 12px 20px;
+  font-size: var(--font-size-product-name);
   overflow-wrap: anywhere;
 }
 
@@ -69,6 +71,7 @@
 
 .root[data-featured] .name {
   margin: 6px 12px 12px;
+  font-size: var(--mantine-font-size-xl);
 }
 
 .root[data-featured] .add {
@@ -80,6 +83,5 @@
 @media (max-width: 599px) {
   .name {
     margin-bottom: 12px;
-    font-size: 1rem;
   }
 }

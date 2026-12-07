@@ -3,7 +3,7 @@
   align-items: center;
   gap: 4px;
   color: var(--color-foreground);
-  font-size: 16px;
+  font-size: var(--mantine-font-size-md);
   font-weight: 800;
   text-decoration: none;
 }

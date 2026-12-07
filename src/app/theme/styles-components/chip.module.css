@@ -3,9 +3,9 @@
   padding-inline: clamp(rem(18px), 2.2vw, rem(32px));
   border: 0;
   border-radius: var(--mantine-radius-xl);
-  font-size: 20px;
+  font-size: var(--font-size-category-label);
   font-weight: 700;
-  line-height: 1.4;
+  line-height: var(--line-height-title);
 }
 
 .root[data-variant='catalog-category'] .label:not([data-disabled]) {
@@ -34,6 +34,5 @@
 @media (max-width: em(760px)) {
   .root[data-variant='catalog-category'] .label {
     height: 44px;
-    font-size: 14px;
   }
 }

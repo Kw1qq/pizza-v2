@@ -7,11 +7,10 @@
   --button-padding-x-md: 24px;
   --button-padding-x-lg: 24px;
 
-  --button-label-size: 14px;
-  --button-label-line-height: 20px;
   --button-icon-size: 16px;
   --button-icon-gap: 8px;
   --button-outline-width: 1px;
 
+  font-size: var(--mantine-font-size-sm);
   transition: var(--transition, none);
 }

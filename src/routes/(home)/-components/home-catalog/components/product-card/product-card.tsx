@@ -31,7 +31,7 @@ export function ProductCard({ item, onAdd }: ProductCardProps) {
         )}
         {item.badge && <Badge className={classes.badge}>{item.badge}</Badge>}
       </div>
-      <Title className={classes.name} lh={1.4} order={3} size={20}>
+      <Title className={classes.name} order={3}>
         {item.name}
       </Title>
       <Button
