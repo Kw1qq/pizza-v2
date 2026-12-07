@@ -87,7 +87,7 @@
   color: var(--color-brand-foreground);
 }
 
-@media (width < $mantine-breakpoint-md) {
+@media (width < $mantine-breakpoint-sm) {
   .root {
     margin-block: 64px 32px;
   }
