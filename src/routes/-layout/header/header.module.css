@@ -18,12 +18,10 @@
 
 .address {
   min-width: 0;
-  padding-inline: 0;
-  color: var(--color-foreground);
+  color: var(--mantine-color-text);
 }
 
 .addressLabel {
-  display: block;
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -41,6 +39,10 @@
 }
 
 @media (width < $mantine-breakpoint-sm) {
+  .actions > .address {
+    --button-padding-x-md: var(--button-padding-x-sm);
+  }
+
   .profileIcon {
     display: none;
   }

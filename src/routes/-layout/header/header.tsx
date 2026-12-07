@@ -30,12 +30,11 @@ export function Header() {
               rightSection={
                 <ChevronDown aria-hidden='true' className={classes.addressIcon} size={14} />
               }
-              classNames={{ label: classes.addressLabel, root: classes.address }}
-              size='sm'
+              className={classes.address}
               variant='subtle'
               onClick={() => setAddressOpened((opened) => !opened)}
             >
-              {address || 'Укажите адрес доставки'}
+              <span className={classes.addressLabel}>{address || 'Укажите адрес доставки'}</span>
             </Button>
           </Popover.Target>
           <Popover.Dropdown className={classes.addressDropdown}>
