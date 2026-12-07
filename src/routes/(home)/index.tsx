@@ -7,7 +7,7 @@ import { CatalogError } from './-components/catalog-error'
 import { HomeCatalog } from './-components/home-catalog'
 import { toCatalogItem } from './-utils/to-catalog-item'
 
-export const Route = createFileRoute('/')({
+export const Route = createFileRoute('/(home)/')({
   component: HomePage,
   errorComponent: CatalogError,
   loader: async ({ context }) => {

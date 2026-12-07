@@ -1,7 +1,7 @@
 import { Badge, Button, Title } from '@mantine/core'
 import { Pizza, Plus } from 'lucide-react'
 
-import type { CatalogItem } from '@/routes/-types/catalog-item'
+import type { CatalogItem } from '@/routes/(home)/-types/catalog-item'
 
 import { formatPrice } from '@/utils/format-price'
 

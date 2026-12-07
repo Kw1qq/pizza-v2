@@ -2,10 +2,10 @@
 
 ## Routes and components
 
-- Keep the home route in `src/routes/index.tsx`. Give each other route its own directory with `index.tsx` and an optional `route.tsx` for a layout. Keep route declarations and data-loading wiring in route files.
+- Keep the home route in `src/routes/(home)/index.tsx`. The `(home)` route group keeps its URL at `/`. Give each other route its own directory with `index.tsx` and an optional `route.tsx` for a layout. Keep route declarations and data-loading wiring in route files.
 - Reserve `-components` and `src/shared` for UI components, their CSS modules, and their re-exports. Keep route-local utilities, constants, and types in folders such as `-utils`, `-constants`, and `-types`. TanStack skips directories prefixed with `-` when generating routes.
 - Keep each component in its own kebab-case directory with a named PascalCase function in `component-name.tsx`, styles in `component-name.module.css`, and an `index.ts` re-export. Keep route layout styles with the wrapping component.
-- Put subcomponents used by one parent in that parent's `components/` directory. The catalog toolbar, sections, product cards, and cart are under `src/routes/-components/home-catalog/components/`.
+- Put subcomponents used by one parent in that parent's `components/` directory. The catalog toolbar, sections, product cards, and cart are under `src/routes/(home)/-components/home-catalog/components/`.
 
 ## Mantine and PostCSS
 

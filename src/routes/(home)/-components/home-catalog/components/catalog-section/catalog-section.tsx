@@ -1,7 +1,7 @@
 import { Text, Title } from '@mantine/core'
 
 import type { PizzaCategory } from '@/api/pizzas/types'
-import type { CatalogItem } from '@/routes/-types/catalog-item'
+import type { CatalogItem } from '@/routes/(home)/-types/catalog-item'
 
 import promotion from '@/assets/promotion.png'
 import { categories } from '@/routes/-constants/catalog-categories'

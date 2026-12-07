@@ -1,7 +1,7 @@
 import { VisuallyHidden } from '@mantine/core'
 import { useState } from 'react'
 
-import type { CatalogItem } from '@/routes/-types/catalog-item'
+import type { CatalogItem } from '@/routes/(home)/-types/catalog-item'
 
 import { categoryIds } from '@/routes/-constants/catalog-categories'
 
